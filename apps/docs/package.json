@@ -9,8 +9,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.6",
-    "astro": "^7.4.0"
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.5.4"
   },
   "devDependencies": {
     "@shipdot/cli": "workspace:^",
